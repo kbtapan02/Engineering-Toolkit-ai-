@@ -1,0 +1,468 @@
+
+<a href="#home" class="logo">
+  <span class="logo-icon">⚙</span>
+  Engineering Toolkit AI
+</a>
+
+<button class="menu-btn"
+        onclick="toggleMenu()"
+        aria-label="Open navigation menu">
+  ☰
+</button>
+
+<div class="nav-links" id="navLinks">
+  <a href="#home">Home</a>
+  <a href="#calculators">Calculators</a>
+  <a href="#formulas">Formula Library</a>
+  <a href="#ai">AI Assistant</a>
+  <a href="#about">About Us</a>
+  <a href="#contact">Contact</a>
+  <a href="#privacy">Privacy</a>
+  <a href="#disclaimer">Disclaimer</a>
+</div>
+<h1>Engineering Toolkit AI</h1>
+
+<p>
+  Calculate, analyze, learn, and solve engineering
+  problems with practical engineering tools and formulas.
+</p>
+
+<div class="search-box">
+  <input
+    type="search"
+    id="globalSearch"
+    placeholder="Search calculators, formulas or topics..."
+    aria-label="Search engineering tools">
+
+  <button onclick="searchTools()">
+    Search
+  </button>
+</div>
+<div class="section-title">
+  <h2>Engineering Categories</h2>
+  <p>Explore practical tools for different engineering disciplines.</p>
+</div>
+
+<div class="card-grid">
+
+  <div class="category-card">
+    ⚙️
+    <strong>Mechanical Engineering</strong>
+    <span>Machines, forces and power</span>
+  </div>
+
+  <div class="category-card">
+    💧
+    <strong>Fluid Mechanics</strong>
+    <span>Flow, pressure and pumps</span>
+  </div>
+
+  <div class="category-card">
+    🌡️
+    <strong>Thermodynamics</strong>
+    <span>Heat and energy calculations</span>
+  </div>
+
+  <div class="category-card">
+    🔩
+    <strong>Machine Design</strong>
+    <span>Stress, torque and shafts</span>
+  </div>
+
+  <div class="category-card">
+    📐
+    <strong>Engineering Mathematics</strong>
+    <span>Practical engineering equations</span>
+  </div>
+
+</div>
+<div class="section-title">
+  <h2>Engineering Calculators</h2>
+  <p>Quick tools for common engineering calculations.</p>
+</div>
+
+<div class="card-grid">
+
+  <div class="card">
+    <div class="card-icon">🔄</div>
+    <h3>Unit Converter</h3>
+    <p>Convert engineering units quickly and accurately.</p>
+    <a href="#" class="card-button">Open Calculator</a>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">💨</div>
+    <h3>Pressure Calculator</h3>
+    <p>Calculate pressure using force and area.</p>
+    <a href="#" class="card-button">Open Calculator</a>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">💪</div>
+    <h3>Force Calculator</h3>
+    <p>Calculate force using mass and acceleration.</p>
+    <a href="#" class="card-button">Open Calculator</a>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">🔧</div>
+    <h3>Torque Calculator</h3>
+    <p>Calculate torque from force and lever arm.</p>
+    <a href="#" class="card-button">Open Calculator</a>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">⚙️</div>
+    <h3>Shaft Power Calculator</h3>
+    <p>Calculate rotational shaft power.</p>
+    <a href="#" class="card-button">Open Calculator</a>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">🚰</div>
+    <h3>Pump Power Calculator</h3>
+    <p>Estimate hydraulic and input pump power.</p>
+    <a href="#" class="card-button">Open Calculator</a>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">🧪</div>
+    <h3>Reynolds Number</h3>
+    <p>Calculate Reynolds number for fluid flow.</p>
+    <a href="#" class="card-button">Open Calculator</a>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">🔩</div>
+    <h3>Stress Calculator</h3>
+    <p>Calculate normal stress from force and area.</p>
+    <a href="#" class="card-button">Open Calculator</a>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">📏</div>
+    <h3>Strain Calculator</h3>
+    <p>Calculate engineering strain.</p>
+    <a href="#" class="card-button">Open Calculator</a>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">🌡️</div>
+    <h3>Heat Transfer</h3>
+    <p>Perform basic heat-transfer calculations.</p>
+    <a href="#" class="card-button">Open Calculator</a>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">📐</div>
+    <h3>Length Converter</h3>
+    <p>Convert common engineering length units.</p>
+    <a href="#" class="card-button">Open Calculator</a>
+  </div>
+
+  <div class="card">
+    <div class="card-icon">⚡</div>
+    <h3>Power Converter</h3>
+    <p>Convert watts, kilowatts and horsepower.</p>
+    <a href="#" class="card-button">Open Calculator</a>
+  </div>
+
+</div>
+<div class="section-title">
+  <h2>Engineering Formula Library</h2>
+  <p>Useful equations for engineering study and preliminary calculations.</p>
+</div>
+
+<div class="card-grid">
+
+  <div class="card formula">
+    <h3>Force</h3>
+    <div class="formula-equation">F = ma</div>
+    <p>
+      F = Force, m = Mass, a = Acceleration.
+    </p>
+  </div>
+
+  <div class="card formula">
+    <h3>Torque</h3>
+    <div class="formula-equation">T = Fr</div>
+    <p>
+      T = Torque, F = Force, r = Lever arm.
+    </p>
+  </div>
+
+  <div class="card formula">
+    <h3>Normal Stress</h3>
+    <div class="formula-equation">σ = F / A</div>
+    <p>
+      σ = Stress, F = Force, A = Area.
+    </p>
+  </div>
+
+  <div class="card formula">
+    <h3>Reynolds Number</h3>
+    <div class="formula-equation">Re = ρVD / μ</div>
+    <p>
+      Used to characterize fluid-flow regimes.
+    </p>
+  </div>
+
+  <div class="card formula">
+    <h3>Pump Hydraulic Power</h3>
+    <div class="formula-equation">P = ρgQH</div>
+    <p>
+      Hydraulic power based on flow and head.
+    </p>
+  </div>
+
+</div>
+<h2>🤖 AI Engineering Assistant</h2>
+
+<p>
+  Ask engineering questions, understand formulas,
+  explain calculations and troubleshoot technical problems.
+</p>
+
+<p>
+  <strong>AI integration ready.</strong>
+  The initial calculator version does not require a paid AI API.
+</p>
+
+<a href="#" class="ai-button">
+  Open AI Assistant
+</a>
+<div class="section-title">
+  <h2>About Us</h2>
+</div>
+
+<div class="about-content">
+
+  <p>
+    <strong>Engineering Toolkit AI</strong> is an
+    engineering-focused digital toolkit designed to provide
+    practical calculators, formulas, unit conversions and
+    technical learning resources.
+  </p>
+
+  <p>
+    The platform is designed for engineers, engineering
+    students, technicians, maintenance professionals and
+    technical users.
+  </p>
+
+  <p>
+    Our goal is to make engineering calculations and
+    technical knowledge easier to access and understand.
+  </p>
+
+  <p>
+    <strong>Owner:</strong> Tapan Kumar Banik
+  </p>
+
+  <p>
+    <strong>Website:</strong>
+    <a href="https://2734340.mobirisesite.com/"
+       target="_blank"
+       rel="noopener">
+      2734340.mobirisesite.com
+    </a>
+  </p>
+
+</div>
+<div class="section-title">
+  <h2>Contact Us</h2>
+  <p>Have a question, suggestion or correction?</p>
+</div>
+
+<div class="contact-grid">
+
+  <div class="contact-info">
+
+    <h3>Owner Information</h3>
+
+    <p>
+      <strong>Owner:</strong>
+      Tapan Kumar Banik
+    </p>
+
+    <p>
+      <strong>Email:</strong>
+      <a href="mailto:sik963587@gmail.com">
+        sik963587@gmail.com
+      </a>
+    </p>
+
+    <p>
+      <strong>Website:</strong>
+      <a href="https://2734340.mobirisesite.com/"
+         target="_blank"
+         rel="noopener">
+        2734340.mobirisesite.com
+      </a>
+    </p>
+
+  </div>
+
+  <form class="contact-form"
+        onsubmit="submitContact(event)">
+
+    <input
+      type="text"
+      id="name"
+      placeholder="Your Name"
+      required>
+
+    <input
+      type="email"
+      id="email"
+      placeholder="Your Email"
+      required>
+
+    <input
+      type="text"
+      id="subject"
+      placeholder="Subject"
+      required>
+
+    <textarea
+      id="message"
+      placeholder="Your Message"
+      required></textarea>
+
+    <button class="submit-btn"
+            type="submit">
+      Send Message
+    </button>
+
+  </form>
+
+</div>
+<div class="section-title">
+  <h2>Privacy Policy</h2>
+</div>
+
+<div class="legal-box">
+
+  <h3>Information We May Collect</h3>
+
+  <p>
+    Depending on the features implemented, the application
+    may receive information submitted through forms, such as
+    name, email address and message content.
+  </p>
+
+  <h3>Technical Information</h3>
+
+  <p>
+    Technical information such as browser or device
+    information may be processed when required by hosting,
+    security, analytics or other implemented services.
+  </p>
+
+  <h3>Data Use</h3>
+
+  <p>
+    Information may be used to respond to inquiries,
+    maintain the application, improve functionality and
+    provide requested services.
+  </p>
+
+  <h3>Third-Party Services</h3>
+
+  <p>
+    If third-party services such as analytics, advertising,
+    authentication or AI services are added, this policy
+    should be updated to describe their actual data practices.
+  </p>
+
+  <h3>Contact</h3>
+
+  <p>
+    Tapan Kumar Banik —
+    sik963587@gmail.com
+  </p>
+
+</div>
+<div class="section-title">
+  <h2>Engineering Disclaimer</h2>
+</div>
+
+<div class="legal-box">
+
+  <p>
+    Engineering Toolkit AI is intended for educational,
+    informational and preliminary calculation purposes.
+  </p>
+
+  <p>
+    Users must independently verify calculations,
+    assumptions, units, standards, codes, manufacturer
+    specifications, applicable laws and regulations before
+    using results in real-world engineering projects.
+  </p>
+
+  <p>
+    The application does not replace qualified professional
+    engineering judgment, site inspection, manufacturer
+    specifications, applicable standards or professional
+    design review.
+  </p>
+
+  <p>
+    The owner and website are not responsible for losses,
+    damages, injuries or other consequences resulting from
+    reliance on calculations or information provided by the
+    application.
+  </p>
+
+</div>
+<div>
+
+  <h3>⚙ Engineering Toolkit AI</h3>
+
+  <p>
+    Smart engineering tools, formulas and technical
+    resources for engineers and students.
+  </p>
+
+  <p style="margin-top:12px;">
+    Owner: Tapan Kumar Banik
+  </p>
+
+  <p>
+    Email: sik963587@gmail.com
+  </p>
+
+</div>
+
+<div>
+
+  <h3>Quick Links</h3>
+
+  <a href="#home">Home</a>
+  <a href="#calculators">Calculators</a>
+  <a href="#formulas">Formula Library</a>
+  <a href="#ai">AI Assistant</a>
+
+</div>
+
+<div>
+
+  <h3>Information</h3>
+
+  <a href="#about">About Us</a>
+  <a href="#contact">Contact</a>
+  <a href="#privacy">Privacy Policy</a>
+  <a href="#disclaimer">Disclaimer</a>
+
+  <a href="https://2734340.mobirisesite.com/"
+     target="_blank"
+     rel="noopener">
+    Owner Website
+  </a>
+
+</div>
+© 2026 Engineering Toolkit AI.
+All rights reserved.
+<br>
+Owned by Tapan Kumar Banik.
